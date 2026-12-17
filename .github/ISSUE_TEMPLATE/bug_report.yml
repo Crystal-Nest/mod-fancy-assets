@@ -1,0 +1,39 @@
+name: Report an asset problem
+description: Report a broken link, incorrect image, or another problem with an existing asset.
+type: Bug
+assignees:
+  - Crystal-Spider
+body:
+  - type: checkboxes
+    id: duplicates
+    attributes:
+      label: Search for existing issues
+      options:
+        - label: I have searched for existing issues.
+          required: true
+  - type: input
+    id: asset
+    attributes:
+      label: Asset path or URL
+      placeholder: minecraft/26-4.svg
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where did you see the problem?
+      placeholder: https://github.com/Crystal-Nest/cobweb#readme
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened and what should appear instead?
+      placeholder: The Minecraft 26.4 badge is missing from the README. A broken image is displayed where the badge should be.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional details or screenshots
+      placeholder: Attach a screenshot or add steps to reproduce the problem.
