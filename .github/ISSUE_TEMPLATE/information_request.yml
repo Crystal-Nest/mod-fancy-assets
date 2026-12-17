@@ -1,0 +1,25 @@
+name: Ask a question
+description: Ask about finding, using, or contributing assets in this collection.
+type: Question
+assignees:
+  - Crystal-Spider
+body:
+  - type: checkboxes
+    id: duplicates
+    attributes:
+      label: Search for existing issues
+      options:
+        - label: I have searched for existing issues.
+          required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+      placeholder: Where can I find the editable source for the Cobweb banner?
+    validations:
+      required: true
+  - type: input
+    id: asset
+    attributes:
+      label: Asset path or link
+      placeholder: cobweb/banner.png
